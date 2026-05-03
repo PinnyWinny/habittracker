@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "27979403204",
+    "project_id": "habittracker-c3634",
+    "storage_bucket": "habittracker-c3634.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:27979403204:android:30bd7fb81e01f398131e91",
+        "android_client_info": {
+          "package_name": "com.example.habittracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRIa_7JkucqX24z_bS6Fu8C1DD6Zd06dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
